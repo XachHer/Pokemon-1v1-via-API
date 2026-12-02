@@ -12,4 +12,4 @@ java PokemonBattle
 Needs Java 11 or newer.
 
 ## Status
-Checkpoint (3A): skeleton that sends a request to the API and prints the response if the code is 200.
+Final version: the user picks a Pokemon, the computer picks a random one, and they battle stat by stat. You can play as many times as you want.
